@@ -1,0 +1,11 @@
+C:\Users\User\Desktop\PolyclinicSystem\PolyclinicLibrary\bin\Debug\net8.0\PolyclinicLibrary.deps.json
+C:\Users\User\Desktop\PolyclinicSystem\PolyclinicLibrary\bin\Debug\net8.0\PolyclinicLibrary.dll
+C:\Users\User\Desktop\PolyclinicSystem\PolyclinicLibrary\bin\Debug\net8.0\PolyclinicLibrary.pdb
+C:\Users\User\Desktop\PolyclinicSystem\PolyclinicLibrary\obj\Debug\net8.0\PolyclinicLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\PolyclinicSystem\PolyclinicLibrary\obj\Debug\net8.0\PolyclinicLibrary.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\PolyclinicSystem\PolyclinicLibrary\obj\Debug\net8.0\PolyclinicLibrary.AssemblyInfo.cs
+C:\Users\User\Desktop\PolyclinicSystem\PolyclinicLibrary\obj\Debug\net8.0\PolyclinicLibrary.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\PolyclinicSystem\PolyclinicLibrary\obj\Debug\net8.0\PolyclinicLibrary.dll
+C:\Users\User\Desktop\PolyclinicSystem\PolyclinicLibrary\obj\Debug\net8.0\refint\PolyclinicLibrary.dll
+C:\Users\User\Desktop\PolyclinicSystem\PolyclinicLibrary\obj\Debug\net8.0\PolyclinicLibrary.pdb
+C:\Users\User\Desktop\PolyclinicSystem\PolyclinicLibrary\obj\Debug\net8.0\ref\PolyclinicLibrary.dll
